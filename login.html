@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Laundry Management - Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="auth-wrapper">
+        <div class="auth-card">
+            <div class="logo">
+                <i class="bi bi-droplet-fill"></i>
+                <h2>Laundry Management System</h2>
+            </div>
+            <h3>Sign in to your account</h3>
+
+            <form id="loginForm">
+                <div class="form-group">
+                    <label>Username</label>
+                    <input type="text" id="username" placeholder="Enter username" />
+                    <small class="error-msg" id="usernameError"></small>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="password" placeholder="Enter password" />
+                    <small class="error-msg" id="passwordError"></small>
+                </div>
+                <button type="submit" class="btn-auth">Login</button>
+                <p class="switch-link">Don't have an account? <a href="register.html">Register here</a></p>
+                <p class="switch-link" style="margin-top:8px;">
+                    <small style="color:#aaa;">Login: <strong>26mcaa62</strong> / <strong>wesly@</strong></small>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>
